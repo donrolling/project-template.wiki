@@ -4,7 +4,7 @@ In order to take advantage of the code generator that is included in this projec
 
 Here is an example table:
 
-`CREATE TABLE [Membership].[Client](
+CREATE TABLE [Membership].[Client](
     [Id] [bigint] IDENTITY(1,1) NOT NULL,
     [Name] [nvarchar](50) NOT NULL,
     [Code] [uniqueidentifier] NOT NULL,
