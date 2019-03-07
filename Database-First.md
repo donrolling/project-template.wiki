@@ -1,22 +1,22 @@
 Database First
 
-n order to take advantage of the code generator that is included in this project template, you'll need to start with a table in a database. The code generator is capable of generating code from configuration files, however this feature is not supported in the context of the project template. If you have interest in this feature, please contact me about this functionality.
+In order to take advantage of the code generator that is included in this project template, you'll need to start with a table in a database. The code generator is capable of generating code from configuration files, however this feature is not supported in the context of the project template. If you have interest in this feature, please contact me about this functionality.
 
 Here is an example table:
-CREATE TABLE [Membership].[Client](
-[Id] [bigint] IDENTITY(1,1) NOT NULL,
-[Name] [nvarchar](50) NOT NULL,
-[Code] [uniqueidentifier] NOT NULL,
-[Secret] [nvarchar](250) NOT NULL,
-[IsActive] [bit] NULL,
-[CreatedById] [bigint] NULL,
-[CreatedDate] [datetime] NULL,
-[UpdatedById] [bigint] NULL,
-[UpdatedDate] [datetime] NULL,
-CONSTRAINT [PK_Client] PRIMARY KEY CLUSTERED
-([Id] ASC) WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]) ON [PRIMARY]
-GO
-ALTER TABLE [Membership].[Client] ADD CONSTRAINT [DF_Client_IsActive] DEFAULT ((1)) FOR [IsActive]
+`CREATE TABLE [Membership].[Client](`
+`[Id] [bigint] IDENTITY(1,1) NOT NULL,`
+`[Name] [nvarchar](50) NOT NULL,`
+`[Code] [uniqueidentifier] NOT NULL,`
+`[Secret] [nvarchar](250) NOT NULL,`
+`[IsActive] [bit] NULL,`
+`[CreatedById] [bigint] NULL,`
+`[CreatedDate] [datetime] NULL,`
+`[UpdatedById] [bigint] NULL,`
+`[UpdatedDate] [datetime] NULL,`
+`CONSTRAINT [PK_Client] PRIMARY KEY CLUSTERED`
+`([Id] ASC) WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]) ON [PRIMARY]`
+`GO`
+`ALTER TABLE [Membership].[Client] ADD CONSTRAINT [DF_Client_IsActive] DEFAULT ((1)) FOR [IsActive]`
 
 There are a few extremely important rules to using the code generation templates that have been provided.
 Primary Key
