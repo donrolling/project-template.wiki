@@ -26,7 +26,7 @@ ExcludeTheseTables: When this value is set, the table names that appear here wil
 
 ExcludeTheseTemplates: When this value is set, the template names that appear here will not get processed.
 
-PostProcessScripts: An array of strings that contains the names scripts located inside of the "\pcg-project-template\Tools\CodeGenerator\Scripts" directory that will be run after the processing of the templates.
+PostProcessScripts: An array of strings that contains the names scripts located inside of the "\project-template\Tools\CodeGenerator\Scripts" directory that will be run after the processing of the templates.
 
 Templates: A list of the templates that will be run during template processing. Each template can have a output path relative to the OutputDirectory value.
 
