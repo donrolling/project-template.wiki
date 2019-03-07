@@ -1,8 +1,8 @@
 The code generator is key to rapid development. It is included in this project so that the developer may gain the benefit of having consistent design, location and name of objects to help provide a predictable place to do work focused around a specific entity.
 Important Facts
 
-    The application resides here: \pcg-project-template\Tools
-    The best way to run it is to execute this PowerShell script \pcg-project-template\Tools\generateCode.ps1
+    The application resides here: \project-template\Tools
+    The best way to run it is to execute this PowerShell script \project-template\Tools\generateCode.ps1
     Please see the configuration guide. It will need to be set up before usage.
     The Code Generator uses the Razor Engine to process templates.
 
