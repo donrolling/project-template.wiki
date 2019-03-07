@@ -3,6 +3,7 @@ Database First
 In order to take advantage of the code generator that is included in this project template, you'll need to start with a table in a database. The code generator is capable of generating code from configuration files, however this feature is not supported in the context of the project template. If you have interest in this feature, please contact me about this functionality.
 
 Here is an example table:
+
 `CREATE TABLE [Membership].[Client](`
 `[Id] [bigint] IDENTITY(1,1) NOT NULL,`
 `[Name] [nvarchar](50) NOT NULL,`
