@@ -1,4 +1,4 @@
-Location: \pcg-project-template\Tools\CodeGenerator\config.json
+Location: \project-template\Tools\CodeGenerator\config.json
 {
 "ConnectionString": "",
 "ProcessTemplateStubs": false,
